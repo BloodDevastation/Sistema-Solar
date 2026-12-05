@@ -1,0 +1,11 @@
+<div class="card">
+  <h3><a href="{% url 'detalhe' planeta.id %}">{{ planeta.nome }}</a></h3>
+  <p>{{ planeta.get_tipo_display }} · {{ planeta.luas }} lua{{ planeta.luas|pluralize }}</p>
+  <p>☀️ {{ planeta.distancia }} milhões de km do Sol</p>
+  {% if planeta.luas > 0 %}
+    <span class="selo">🌙 Tem luas</span>
+  {% else %}
+    <span class="selo">🌑 Sem luas</span>
+  {% endif %}
+  <p>🚀 {{ planeta.exploracoes }} exploraç{{ planeta.exploracoes|pluralize:'ão,ões' }}</p>
+</div>

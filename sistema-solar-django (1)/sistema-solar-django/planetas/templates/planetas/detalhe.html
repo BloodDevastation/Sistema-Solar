@@ -1,0 +1,45 @@
+{% extends 'planetas/base.html' %}
+
+{% block titulo %}{{ planeta.nome }}{% endblock %}
+
+{% block conteudo %}
+  <a href="{% url 'home' %}">← Voltar para a lista</a>
+
+  <div class="detalhe">
+    <h2>{{ planeta.nome }}</h2>
+    <p>{{ planeta.get_tipo_display }} · {{ planeta.luas }} lua{{ planeta.luas|pluralize }}</p>
+    <p>☀️ {{ planeta.distancia }} milhões de km do Sol</p>
+    <p>🚀 {{ planeta.exploracoes }} exploraç{{ planeta.exploracoes|pluralize:'ão,ões' }}</p>
+
+    <button id="botao-curiosidade" class="botao">Mostrar curiosidade</button>
+    <p id="curiosidade" class="escondido">
+      {{ planeta.descricao|default:'Este planeta ainda não tem curiosidades.' }}
+    </p>
+
+    <form method="post" action="{% url 'explorar' planeta.id %}">
+      {% csrf_token %}
+      <button type="submit" class="botao">🚀 Explorar este planeta</button>
+    </form>
+
+    <div class="treino">
+      <h3>⚖️ Quanto você pesaria em cada planeta?</h3>
+      <label for="massa">Sua massa (kg):</label>
+      <input type="number" id="massa" min="1" max="300" value="30">
+      <button id="calcular" class="botao alvo">Calcular</button>
+      <p id="aviso-peso"></p>
+      <table id="tabela-pesos" class="tabela escondido">
+        <thead>
+          <tr><th>Planeta</th><th>Seu peso</th></tr>
+        </thead>
+        <tbody>
+          {% for p in todos %}
+            <tr data-gravidade="{{ p.gravidade|stringformat:'.2f' }}"{% if p.id == planeta.id %} class="destaque"{% endif %}>
+              <td>{{ p.nome }}</td>
+              <td class="peso">-</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends 'planetas/base.html' %}
+
+{% block conteudo %}
+  <h2>Nossos planetas</h2>
+  <p class="visitas">
+    Você já visitou o sistema solar {{ visitas }} vez{{ visitas|pluralize:'es' }}! 🚀
+  </p>
+  <div class="grade">
+    {% for planeta in planetas %}
+      {% include 'planetas/_card.html' with planeta=planeta %}
+    {% empty %}
+      <p>Nenhum planeta por aqui ainda. Carregue os dados iniciais ou cadastre um!</p>
+    {% endfor %}
+  </div>
+{% endblock %}

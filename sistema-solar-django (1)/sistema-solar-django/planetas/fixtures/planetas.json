@@ -1,0 +1,119 @@
+[
+  {
+    "model": "planetas.planeta",
+    "pk": 1,
+    "fields": {
+      "nome": "Mercúrio",
+      "tipo": "rochoso",
+      "distancia": "57.9",
+      "luas": 0,
+      "gravidade": "3.70",
+      "descricao": "O menor planeta e o mais próximo do Sol. Um ano em Mercúrio dura só 88 dias da Terra!",
+      "exploracoes": 0
+    }
+  },
+  {
+    "model": "planetas.planeta",
+    "pk": 2,
+    "fields": {
+      "nome": "Vênus",
+      "tipo": "rochoso",
+      "distancia": "108.2",
+      "luas": 0,
+      "gravidade": "8.87",
+      "descricao": "É o planeta mais quente do Sistema Solar, por causa da sua atmosfera grossa. Gira ao contrário dos outros.",
+      "exploracoes": 0
+    }
+  },
+  {
+    "model": "planetas.planeta",
+    "pk": 3,
+    "fields": {
+      "nome": "Terra",
+      "tipo": "rochoso",
+      "distancia": "149.6",
+      "luas": 1,
+      "gravidade": "9.81",
+      "descricao": "Nossa casa! É o único lugar conhecido com vida e muita água líquida na superfície.",
+      "exploracoes": 0
+    }
+  },
+  {
+    "model": "planetas.planeta",
+    "pk": 4,
+    "fields": {
+      "nome": "Marte",
+      "tipo": "rochoso",
+      "distancia": "227.9",
+      "luas": 2,
+      "gravidade": "3.71",
+      "descricao": "O planeta vermelho. Tem o maior vulcão do Sistema Solar, o Monte Olimpo.",
+      "exploracoes": 0
+    }
+  },
+  {
+    "model": "planetas.planeta",
+    "pk": 5,
+    "fields": {
+      "nome": "Júpiter",
+      "tipo": "gasoso",
+      "distancia": "778.5",
+      "luas": 95,
+      "gravidade": "24.79",
+      "descricao": "O maior de todos. A Grande Mancha Vermelha é uma tempestade gigante que dura séculos.",
+      "exploracoes": 0
+    }
+  },
+  {
+    "model": "planetas.planeta",
+    "pk": 6,
+    "fields": {
+      "nome": "Saturno",
+      "tipo": "gasoso",
+      "distancia": "1432.0",
+      "luas": 146,
+      "gravidade": "10.44",
+      "descricao": "Famoso pelos seus anéis de gelo e rocha. É tão leve que boiaria na água, se existisse uma banheira grande o bastante!",
+      "exploracoes": 0
+    }
+  },
+  {
+    "model": "planetas.planeta",
+    "pk": 7,
+    "fields": {
+      "nome": "Urano",
+      "tipo": "gasoso",
+      "distancia": "2867.0",
+      "luas": 28,
+      "gravidade": "8.87",
+      "descricao": "Gira deitado, como uma bola rolando de lado. Tem uma cor azul-esverdeada.",
+      "exploracoes": 0
+    }
+  },
+  {
+    "model": "planetas.planeta",
+    "pk": 8,
+    "fields": {
+      "nome": "Netuno",
+      "tipo": "gasoso",
+      "distancia": "4515.0",
+      "luas": 16,
+      "gravidade": "11.15",
+      "descricao": "O planeta mais distante do Sol, com os ventos mais fortes do Sistema Solar.",
+      "exploracoes": 0
+    }
+  },
+  {
+    "model": "planetas.planeta",
+    "pk": 9,
+    "fields": {
+      "nome": "Plutão",
+      "tipo": "anao",
+      "distancia": "5906.4",
+      "luas": 5,
+      "gravidade": "0.62",
+      "descricao": "Já foi chamado de nono planeta. Hoje é um planeta anão e tem uma mancha em forma de coração.",
+      "exploracoes": 0
+    }
+  }
+]
